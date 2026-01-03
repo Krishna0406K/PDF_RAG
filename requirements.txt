@@ -1,0 +1,15 @@
+youtube-transcript-api
+langchain
+langchain-core
+scikit-learn
+numpy
+pandas
+langchain-text-splitters
+langchain-openai
+langchain-community
+pypdf
+langchain-huggingface
+sentence-transformers
+fastapi
+streamlit
+requests
